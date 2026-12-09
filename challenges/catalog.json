@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "slug": "01-parametric-cad",
+    "title": "Parametric 3D CAD Engine",
+    "discipline": "Computational geometry",
+    "difficulty": "Advanced",
+    "objective": "Build a small parametric solid modeler that produces valid, editable mechanical parts."
+  },
+  {
+    "id": 2,
+    "slug": "02-pcb-autorouter",
+    "title": "PCB Autorouter",
+    "discipline": "Algorithms and EDA",
+    "difficulty": "Advanced",
+    "objective": "Route a constrained two-layer PCB from a netlist and component placement."
+  },
+  {
+    "id": 3,
+    "slug": "03-riscv-emulator",
+    "title": "RISC-V Computer Emulator",
+    "discipline": "Computer architecture",
+    "difficulty": "Advanced",
+    "objective": "Implement a deterministic RISC-V machine capable of executing compiled programs and ultimately booting Linux."
+  },
+  {
+    "id": 4,
+    "slug": "04-distributed-database",
+    "title": "Distributed Relational Database",
+    "discipline": "Database systems",
+    "difficulty": "Expert",
+    "objective": "Build a small transactional relational database and replicate committed data across nodes."
+  },
+  {
+    "id": 5,
+    "slug": "05-browser-engine",
+    "title": "Independent Web Browser Engine",
+    "discipline": "Web systems and graphics",
+    "difficulty": "Expert",
+    "objective": "Render and interact with a bounded set of local HTML/CSS pages without a Chromium or WebKit rendering backend."
+  },
+  {
+    "id": 6,
+    "slug": "06-c-compiler",
+    "title": "C Compiler from Scratch",
+    "discipline": "Compiler engineering",
+    "difficulty": "Advanced",
+    "objective": "Translate a meaningful subset of C to native executable code."
+  },
+  {
+    "id": 7,
+    "slug": "07-plc-platform",
+    "title": "Industrial PLC Programming Platform",
+    "discipline": "Real-time systems",
+    "difficulty": "Advanced",
+    "objective": "Implement a programmable logic controller simulator and runtime with a simple engineering interface."
+  },
+  {
+    "id": 8,
+    "slug": "08-spreadsheet-engine",
+    "title": "Spreadsheet Calculation Engine",
+    "discipline": "Data structures and software architecture",
+    "difficulty": "Advanced",
+    "objective": "Implement spreadsheet cells, formulas and dependency-aware recalculation."
+  },
+  {
+    "id": 9,
+    "slug": "09-finite-element-engine",
+    "title": "Finite Element Simulation Engine",
+    "discipline": "Scientific computing",
+    "difficulty": "Advanced",
+    "objective": "Solve a bounded class of 2D elliptic PDEs using finite elements."
+  },
+  {
+    "id": 10,
+    "slug": "10-unix-kernel",
+    "title": "Small Unix-like Operating System",
+    "discipline": "Operating systems",
+    "difficulty": "Expert",
+    "objective": "Boot a small kernel, run isolated tasks and provide basic userspace services."
+  },
+  {
+    "id": 11,
+    "slug": "11-windows-compatibility",
+    "title": "Windows Application Compatibility Layer",
+    "discipline": "Operating systems and ABI",
+    "difficulty": "Expert",
+    "objective": "Run a bounded selection of simple Windows executables on Linux via a user-space compatibility runtime."
+  },
+  {
+    "id": 12,
+    "slug": "12-video-processing",
+    "title": "Video Processing and Editing Engine",
+    "discipline": "Multimedia systems",
+    "difficulty": "Advanced",
+    "objective": "Build a frame-accurate multitrack video editing and export core."
+  },
+  {
+    "id": 13,
+    "slug": "13-fpga-toolchain",
+    "title": "FPGA Synthesis and Place-and-Route",
+    "discipline": "Digital design and EDA",
+    "difficulty": "Expert",
+    "objective": "Map a small Verilog subset into a supported FPGA fabric and run a real or simulated design."
+  },
+  {
+    "id": 14,
+    "slug": "14-distributed-filesystem",
+    "title": "Distributed Filesystem",
+    "discipline": "Distributed systems",
+    "difficulty": "Expert",
+    "objective": "Expose a filesystem interface backed by replicated storage across multiple nodes."
+  },
+  {
+    "id": 15,
+    "slug": "15-embedded-firmware-platform",
+    "title": "Cross-platform Embedded Firmware Platform",
+    "discipline": "Embedded systems",
+    "difficulty": "Advanced",
+    "objective": "Run one portable application on multiple microcontroller targets with update and rollback support."
+  },
+  {
+    "id": 16,
+    "slug": "16-gpu-compute-runtime",
+    "title": "GPU Computing Runtime",
+    "discipline": "Parallel computing",
+    "difficulty": "Expert",
+    "objective": "Implement a small compute runtime over one documented GPU backend with a clear kernel interface."
+  },
+  {
+    "id": 17,
+    "slug": "17-hypervisor",
+    "title": "Minimal Hypervisor",
+    "discipline": "Virtualization",
+    "difficulty": "Expert",
+    "objective": "Boot and isolate simple guest virtual machines using a documented virtualization interface."
+  },
+  {
+    "id": 18,
+    "slug": "18-sdn-platform",
+    "title": "Software-defined Networking Platform",
+    "discipline": "Networking",
+    "difficulty": "Advanced",
+    "objective": "Build a controller that programs a virtual network and responds to link failures."
+  },
+  {
+    "id": 19,
+    "slug": "19-file-recovery",
+    "title": "File Recovery Engine",
+    "discipline": "Storage and filesystems",
+    "difficulty": "Advanced",
+    "objective": "Recover files from deliberately damaged or deleted data in owned disk images."
+  },
+  {
+    "id": 20,
+    "slug": "20-binary-decompiler",
+    "title": "Binary Decompiler",
+    "discipline": "Program analysis",
+    "difficulty": "Expert",
+    "objective": "Recover readable pseudo-C for small compiled programs and explain recovered control flow."
+  },
+  {
+    "id": 21,
+    "slug": "21-circuit-simulator",
+    "title": "SPICE-like Circuit Simulator",
+    "discipline": "Numerical computing and EDA",
+    "difficulty": "Advanced",
+    "objective": "Implement DC and transient simulation of small electrical circuits."
+  },
+  {
+    "id": 22,
+    "slug": "22-cfd-engine",
+    "title": "Computational Fluid Dynamics Engine",
+    "discipline": "Scientific computing",
+    "difficulty": "Expert",
+    "objective": "Solve a bounded 2D incompressible fluid problem with a numerical discretization."
+  },
+  {
+    "id": 23,
+    "slug": "23-distributed-build",
+    "title": "Distributed Build System",
+    "discipline": "Build engineering and distributed systems",
+    "difficulty": "Advanced",
+    "objective": "Schedule compilation across machines and cache reproducible build artifacts."
+  },
+  {
+    "id": 24,
+    "slug": "24-game-engine",
+    "title": "Real-time 3D Game Engine",
+    "discipline": "Computer graphics",
+    "difficulty": "Advanced",
+    "objective": "Create a small scene engine with interactive rendering and simulation."
+  },
+  {
+    "id": 25,
+    "slug": "25-gis-platform",
+    "title": "Geographic Information System",
+    "discipline": "Spatial computing",
+    "difficulty": "Advanced",
+    "objective": "Build an interactive or command-line spatial data system for queries and map processing."
+  },
+  {
+    "id": 26,
+    "slug": "26-robotics-simulator",
+    "title": "Robotics Simulation Engine",
+    "discipline": "Robotics and physics",
+    "difficulty": "Advanced",
+    "objective": "Simulate a small mobile robot and sensors with repeatable motion and collisions."
+  },
+  {
+    "id": 27,
+    "slug": "27-search-engine",
+    "title": "Full-text Search Engine",
+    "discipline": "Information retrieval",
+    "difficulty": "Advanced",
+    "objective": "Index a document corpus and retrieve ranked results with reproducible evaluation."
+  },
+  {
+    "id": 28,
+    "slug": "28-language-translator",
+    "title": "Programming Language Interoperability Engine",
+    "discipline": "Programming languages",
+    "difficulty": "Advanced",
+    "objective": "Translate a documented source language subset to another language while preserving supported behavior."
+  },
+  {
+    "id": 29,
+    "slug": "29-audio-engine",
+    "title": "Real-time Audio Production Engine",
+    "discipline": "Audio and DSP",
+    "difficulty": "Advanced",
+    "objective": "Build a low-latency multitrack audio processing core with recording and playback."
+  },
+  {
+    "id": 30,
+    "slug": "30-distributed-gpu",
+    "title": "Distributed GPU Orchestration",
+    "discipline": "Distributed computing",
+    "difficulty": "Expert",
+    "objective": "Schedule GPU or simulated accelerator jobs across several trusted workers."
+  },
+  {
+    "id": 31,
+    "slug": "31-silicon-physical-design",
+    "title": "Semiconductor Physical Design Toolchain",
+    "discipline": "Digital design and EDA",
+    "difficulty": "Expert",
+    "objective": "Turn a small gate-level digital design into a layout on a documented open process design kit."
+  },
+  {
+    "id": 32,
+    "slug": "32-industrial-gateway",
+    "title": "Industrial Protocol Gateway",
+    "discipline": "Networking and embedded systems",
+    "difficulty": "Advanced",
+    "objective": "Translate data between industrial protocol endpoints using a well-defined mapping."
+  },
+  {
+    "id": 33,
+    "slug": "33-numerical-language",
+    "title": "MATLAB-like Numerical Computing Environment",
+    "discipline": "Programming languages and numerical computing",
+    "difficulty": "Advanced",
+    "objective": "Implement an array-oriented numerical language/runtime for selected scientific scripts."
+  },
+  {
+    "id": 34,
+    "slug": "34-block-simulation",
+    "title": "Simulink-like Block Simulation",
+    "discipline": "Control systems and software engineering",
+    "difficulty": "Advanced",
+    "objective": "Implement a graphical or declarative block-diagram simulator with continuous/discrete signals."
+  },
+  {
+    "id": 35,
+    "slug": "35-cnc-toolpath",
+    "title": "CNC Toolpath Generation Engine",
+    "discipline": "Computational geometry and CAM",
+    "difficulty": "Advanced",
+    "objective": "Generate simulated toolpaths for simple 2.5D milling operations."
+  },
+  {
+    "id": 36,
+    "slug": "36-digital-twin",
+    "title": "Industrial Digital Twin Platform",
+    "discipline": "Distributed systems and simulation",
+    "difficulty": "Advanced",
+    "objective": "Synchronize a virtual model with a simulated or benign physical device and track its state."
+  },
+  {
+    "id": 37,
+    "slug": "37-document-renderer",
+    "title": "Document Rendering Engine",
+    "discipline": "Graphics and software architecture",
+    "difficulty": "Expert",
+    "objective": "Render a documented subset of complex paginated documents with consistent layout."
+  },
+  {
+    "id": 38,
+    "slug": "38-android-compatibility",
+    "title": "Android Compatibility Layer",
+    "discipline": "Operating systems",
+    "difficulty": "Expert",
+    "objective": "Run a narrow class of Android applications on desktop Linux using documented runtime integration."
+  },
+  {
+    "id": 39,
+    "slug": "39-private-cloud",
+    "title": "Private Cloud Provisioning Platform",
+    "discipline": "Infrastructure engineering",
+    "difficulty": "Expert",
+    "objective": "Provision and manage a small cluster of owned machines through declarative configuration."
+  },
+  {
+    "id": 40,
+    "slug": "40-symbolic-math",
+    "title": "Symbolic Mathematics Engine",
+    "discipline": "Algorithms and mathematics",
+    "difficulty": "Advanced",
+    "objective": "Manipulate symbolic expressions and solve a bounded class of algebra/calculus problems."
+  }
+]
